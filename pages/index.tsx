@@ -97,9 +97,10 @@ const Home = () => {
             </p>
           </div>
         </div>
-        { YearCover(2025, true) }
+        { YearCover(2026, true) }
       </div>
       <div className='Covers wrapper' style={ coverFrameStyle }>
+        { YearCover(2025)}
         { YearCover(2024) }
         { YearCover(2023) }
         { YearCover(2022) }
