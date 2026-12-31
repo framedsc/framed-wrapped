@@ -11,7 +11,7 @@ client = discord.Client(intents=discord.Intents.default(), max_messages=None)
 
 load_dotenv()
 TOKEN = os.environ.get("DISCORD_TOKEN")
-sysdb = TinyDB("sysdb.json", indent=2)
+sysdb = TinyDB("sysdb.json", indent=2, encoding="utf-8")
 
 intents = discord.Intents.default()
 intents.members = True
@@ -34,7 +34,7 @@ async def getLastYearMessages(year):
     #pbar = tqdm(desc="Processing", unit=" items", position=0, leave=True)
     
     # async for message in sys_channel.history(limit=20, after=datetime.datetime(year, 1, 1, 0, 0, 0)):
-    async for message in sys_channel.history(limit=None, after=datetime.datetime(year, 11, 1, 0, 0, 0), before=datetime.datetime(year + 1, 1, 1, 0, 0, 0)):
+    async for message in sys_channel.history(limit=None, after=datetime.datetime(year, 11, 26, 0, 0, 0), before=datetime.datetime(year + 1, 1, 1, 0, 0, 0)):
       if len(message.attachments) == 0:
           continue
 
