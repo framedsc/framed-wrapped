@@ -231,7 +231,7 @@ export function YearCover(year: number, firstCover: boolean = false) {
     const numberOfPastCovers: number = 5;
     const delay = firstCover
       ? changeCoversEveryMs
-      : (year - 2020) * changeCoversEveryMs;
+      : (numberOfPastCovers + 1 - (year - 2020)) * changeCoversEveryMs;
     const timeoutId = setTimeout(() => {
       switchImage();
       startSwitchCoverInterval(
