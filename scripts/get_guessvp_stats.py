@@ -40,6 +40,6 @@ async def getLastYearMessages(year):
 @bot.event
 async def on_ready():
   print("woke up")
-  await getLastYearMessages(2025)
+  await getLastYearMessages(2026)
 
 bot.run(TOKEN)
